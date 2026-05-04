@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.tmp
+
+# Database
+db/
+
+# Exports
+exports/
+
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.egg-info/
+
+# Node
+frontend/.next/
+frontend/node_modules/
+frontend/.vercel/
+
+# OS
+.DS_Store
+Thumbs.db

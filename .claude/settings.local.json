@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(uv sync *)",
+      "Bash(.venv/bin/uvicorn app.main:app --port 8000 --reload)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://127.0.0.1:8000/api/health)",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s http://127.0.0.1:8000/api/settings/status)",
+      "Bash(curl -s -X PUT http://127.0.0.1:8000/api/settings/keys -H 'Content-Type: application/json' -d '{\"anthropic_api_key\":\"sk-ant-testkey1234567890\"}')",
+      "Bash(curl -s http://127.0.0.1:8000/api/pillars)",
+      "Bash(curl -s -X POST http://127.0.0.1:8000/api/pillars -H 'Content-Type: application/json' -d '{\"name\":\"Mental Models\",\"description\":\"Core frameworks for thinking clearly\"}')",
+      "Bash(.venv/bin/python -c \"from notion_client import Client; help\\(Client.__init__\\)\")"
+    ]
+  }
+}
